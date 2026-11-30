@@ -668,7 +668,6 @@ HAPI is the foundation for the **One*** library family in [InternetOfPins](https
 | [OneBus](https://github.com/InternetOfPins/OneBus)       | Bus protocols                  |
 | [OneIO](https://github.com/InternetOfPins/OneIO)         | Physical I/O components        |
 | [OneInput](https://github.com/InternetOfPins/OneInput)   | Composable physical input      |
-| [OneSensor](https://github.com/InternetOfPins/OneSensor) | Sensor components              |
 | [OneItem](https://github.com/InternetOfPins/OneItem)     | Item behavior and presentation |
 | [OneOutput](https://github.com/InternetOfPins/OneOutput) | Output components              |
 | [OneMenu](https://github.com/InternetOfPins/OneMenu)     | Menu system                    |
