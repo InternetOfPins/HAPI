@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.1
+
+No change to the library: `include/` is as in 0.8.0, and `single/hapi.h` differs only in the version it states.
+
+### Changed
+- `examples/static_net`: `WaveOf` binds its source to a local for right shifts (the 4-input classifier is 42 B and 24 cycles on an ATmega328P, from 44 B and 25).
+- `docs/rosCompose.md`: a link to an unpublished folder removed.
+- README: OneSensor, folded into OneIO, is no longer listed.
+
 ## 0.8.0
 
 ### Added

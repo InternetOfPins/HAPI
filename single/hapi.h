@@ -21,7 +21,7 @@
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
  */
-// HAPI 0.8.0, single header: include/hapi/*.h inlined by scripts/amalgamate.py. Do not edit;
+// HAPI 0.8.1, single header: include/hapi/*.h inlined by scripts/amalgamate.py. Do not edit;
 // regenerate with `python3 scripts/amalgamate.py` (tests/single_header/run.sh checks it is current).
 // Headers, in order: hapi/hapi.h, hapi/rules.h, hapi/chain.h, hapi/meta.h, hapi/base.h, hapi/platform/avr/avr_std.h, hapi/slots.h
 #pragma once
